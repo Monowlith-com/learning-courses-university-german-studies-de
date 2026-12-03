@@ -1,0 +1,74 @@
+---
+document_id: "university_german_studies_de:quellenverzeichnis"
+series_id: "university_german_studies_de:_index"
+series_part: 49
+document_version: "0.1.0"
+created: "2026-12-03"
+updated: "2026-12-03"
+title: "Quellenverzeichnis"
+author: "Stephan Kühn"
+document_type: "Quellenverzeichnis"
+project_name: "Learning Courses"
+course: "Germanistik"
+language: "de"
+group: "Quellen"
+study_level: "Bachelor"
+study_role: "Bachelor · Pflichtgrundlagen"
+categories: ["Bildung/Lernkurse", "Germanistik"]
+keywords: ["Germanistik", "Quellenverzeichnis"]
+website: "https://monowlith.com"
+github: "https://github.com/Monowlith-com/learning-courses-university-german-studies-de"
+license: "CC BY-NC-SA 4.0 International"
+---
+
+# Quellenverzeichnis {#quellenverzeichnis}
+
+## Fachquellen {#S1}
+
+Die Liste konsolidiert die tatsächlich dokumentierten Abrufe und Fundstellen aus den Kursdokumenten. Publikations- und Seminarbeschreibungen sind keine Volltextnachweise. Inhaltsprüfungen bleiben in den einzelnen Lektionen und QA-Nachweisen dokumentiert.
+
+- [Andreas Kraß – Höfische Epik: Eine Einführung (Publikationsbeschreibung)](https://link.springer.com/book/10.1007/978-3-662-70620-6) · Gattungen, höfische Kultur, Erzählform und Überlieferung · Zuletzt abgerufen: 2026-12-03 · [M4-L3 – Höfische Epik – Gattung und Bewährung](30-M04-L03.md)
+- [ATLAS Guidelines – Digital Scholarly Editions](https://dh-atlas.github.io/guidelines/dse.html) · Editionsworkflow, Standards, Metadaten und Versionen · Zuletzt abgerufen: 2026-12-03 · [Einführung – Germanistik](10-Introduction.md), [M9-L4 – Digitale Philologie – Transkription, Kodierung und Reproduzierbarkeit](30-M09-L04.md)
+- [Bergische Universität Wuppertal – Formalismus](https://literaturtheorien.uni-wuppertal.de/de/methoden/formalismus/) · Historische Einordnung und literarische Verfahren · Zuletzt abgerufen: 2026-12-03 · [M5-L5 – Literaturtheorie – Methoden und Erkenntnisinteressen](30-M05-L05.md)
+- [Bundeszentrale für politische Bildung – Aufstieg und Ende der Gruppe 47](https://www.bpb.de/shop/zeitschriften/apuz/30413/aufstieg-und-ende-der-gruppe-47/?p=0) · Gruppe 47, Neuanfang und Grenzen der Auseinandersetzung · Zuletzt abgerufen: 2026-12-03 · [M8-L3 – Nachkriegsliteratur – Sprachkritik, Erinnerung und geteilte Öffentlichkeit](30-M08-L03.md)
+- [Bundeszentrale für politische Bildung – Das Deutsche Exilarchiv 1933–1945](https://www.bpb.de/themen/holocaust/erinnerungsorte/503474/das-deutsche-exilarchiv-1933-1945/) · Exil, Publikationen und Nachlässe · Zuletzt abgerufen: 2026-12-03 · [M8-L2 – Exilliteratur – Verfolgung, Sprache und Publikationswege](30-M08-L02.md)
+- [Deutsche Biographie – Hauptmann, Gerhart](https://www.deutsche-biographie.de/gnd118546937.html) · Freie Bühne, Naturalismus und Die Weber · Zuletzt abgerufen: 2026-12-03 · [M7-L4 – Naturalismus – Milieu, Alltagssprache und Sekundenstil](30-M07-L04.md)
+- [Deutsche Biographie – Johann Wolfgang von Goethe](https://www.deutsche-biographie.de/gnd118540238.html) · Götz, Werther und Geniezeit · Zuletzt abgerufen: 2026-12-03 · [M6-L4 – Sturm und Drang – Genie und Konflikt](30-M06-L04.md)
+- [Deutsche Biographie – Martin Opitz](https://www.deutsche-biographie.de/gnd118590111.html) · Poetik von 1624 und Versregeln · Zuletzt abgerufen: 2026-12-03 · [M6-L2 – Barock – Poetik und Vergänglichkeit](30-M06-L02.md)
+- [Deutsches Historisches Museum, LeMO – Kunst und Kultur](https://www.dhm.de/lemo/kapitel/vormaerz-und-revolution/kunst-und-kultur) · Öffentlichkeit, Junges Deutschland und Vormärz · Zuletzt abgerufen: 2026-12-03 · [M7-L2 – Vormärz – Öffentlichkeit, Zensur und Gesellschaftskritik](30-M07-L02.md)
+- [Deutsches Historisches Museum, LeMO – Literatur](https://www.dhm.de/lemo/kapitel/weimarer-republik/kunst-und-kultur/literatur) · Expressionismus, Neue Sachlichkeit und Großstadtroman · Zuletzt abgerufen: 2026-12-03 · [Einführung – Germanistik](10-Introduction.md), [M8-L1 – Moderne – Wahrnehmung, Montage und Neue Sachlichkeit](30-M08-L01.md)
+- [FAU – Leitfaden zum Verfassen wissenschaftlicher Hausarbeiten und Essays in der Neueren deutschen Literatur](https://www.germanistik.phil.fau.de/leitfaden-hausarbeiten-ndl/) · Umgang mit Quellen und Literaturverzeichnis · Zuletzt abgerufen: 2026-12-03 · [M1-L2 – Wissenschaftliches Arbeiten](30-M01-L02.md), [M1-L4 – Quellen und Literaturrecherche](30-M01-L04.md)
+- [Georg-August-Universität Göttingen – Fontane_Effi Briest](https://www.uni-goettingen.de/de/701744.html) · Poetischer Realismus, Verklärung und soziale Zwänge · Zuletzt abgerufen: 2026-12-03 · [M7-L3 – Poetischer Realismus – Alltagswelt und soziale Normen](30-M07-L03.md)
+- [Herrmann / Horstkotte – Gegenwartsliteratur: Eine Einführung (Buchbeschreibung)](https://link.springer.com/book/10.1007/978-3-476-05464-7) · Periodisierung ab 1989/90 und Themenfelder (Buchbeschreibung/Inhaltsverzeichnis) · Zuletzt abgerufen: 2026-12-03 · [M8-L4 – Gegenwartsliteratur – Mehrstimmigkeit, Gedächtnis und globale Bezüge](30-M08-L04.md)
+- [Klassik Stiftung Weimar – Goethe, Schiller und die Weimarer Klassik](https://www.klassik-stiftung.de/themen/goethe-schiller-und-die-weimarer-klassik/) · Humanität, Vernunft und Gefühl; kulturelles Umfeld · Zuletzt abgerufen: 2026-12-03 · [M6-L5 – Weimarer Klassik – Humanität und ästhetische Bildung](30-M06-L05.md)
+- [Leibniz-Institut für Deutsche Sprache – Artikulationsart](https://grammis.ids-mannheim.de/terminologie/33) · Lautbildungsarten · Zuletzt abgerufen: 2026-12-03 · [M2-L1 – Phonetik – Lautbildung und Transkription](30-M02-L01.md)
+- [Leibniz-Institut für Deutsche Sprache – Flexion](https://grammis.ids-mannheim.de/terms/view/75) · Flexionsparadigmen und Kategorien · Zuletzt abgerufen: 2026-12-03 · [M2-L3 – Morphologie – Wortstruktur und Flexion](30-M02-L03.md)
+- [Leibniz-Institut für Deutsche Sprache – Größer als oder größer wie?](https://grammis.ids-mannheim.de/fragen/134) · historischer Wandel der Vergleichspartikeln · Zuletzt abgerufen: 2026-12-03 · [M3-L2 – Sprachgeschichte – Sprachstufen und Wandel](30-M03-L02.md)
+- [Leibniz-Institut für Deutsche Sprache – Historisches Codeswitching mit Deutsch (Publikationsbeschreibung)](https://pub.ids-mannheim.de/extern/slg/slg140.html) · historische Mehrsprachigkeit und Forschungsgegenstand · Zuletzt abgerufen: 2026-12-03 · [M3-L3 – Mehrsprachigkeit – Sprachkontakt und Sprachwechsel](30-M03-L03.md)
+- [Leibniz-Institut für Deutsche Sprache – Illokution](https://grammis.ids-mannheim.de/terminologie/823) · kommunikative Funktion und Sprechakte · Zuletzt abgerufen: 2026-12-03 · [M2-L6 – Pragmatik – Sprachhandlungen und Kontext](30-M02-L06.md)
+- [Leibniz-Institut für Deutsche Sprache – Phonem](https://grammis.ids-mannheim.de/terminologie/908) · Phonem und Allophon · Zuletzt abgerufen: 2026-12-03 · [Einführung – Germanistik](10-Introduction.md), [M2-L2 – Phonologie – Phoneme und Kontraste](30-M02-L02.md)
+- [Leibniz-Institut für Deutsche Sprache – Polysemie](https://grammis.ids-mannheim.de/terminologie/534) · lexikalische Mehrdeutigkeit · Zuletzt abgerufen: 2026-12-03 · [M2-L5 – Semantik – Bedeutung und Mehrdeutigkeit](30-M02-L05.md)
+- [Leibniz-Institut für Deutsche Sprache – Schlaglichter aus der grammis-Werkstatt](https://grammis.ids-mannheim.de/progr@mm/6892) · Korpusbefunde und Aussagegrenzen; Korpusbezug, Datenauswahl und dokumentierter Bezugsrahmen · Zuletzt abgerufen: 2026-12-03 · [Einführung – Germanistik](10-Introduction.md), [M3-L4 – Korpusmethoden – Belege, Frequenzen und Vergleich](30-M03-L04.md), [M10-L2 – Textkorpus – Auswahl, Dokumentation und Kodierung](30-M10-L02.md)
+- [Leibniz-Institut für Deutsche Sprache – topologisches Feldermodell](https://grammis.ids-mannheim.de/terms/view/2021) · lineare Satzstruktur · Zuletzt abgerufen: 2026-12-03 · [M2-L4 – Syntax – Satzglieder und Satzklammer](30-M02-L04.md)
+- [Leibniz-Institut für Deutsche Sprache – Welche Gegenstandsbereiche kann eine Grammatik behandeln?](https://grammis.ids-mannheim.de/progr@mm/3124) · Varietäten und mediale Realisierung · Zuletzt abgerufen: 2026-12-03 · [M3-L1 – Varietäten – Dialekt, Standard und Register](30-M03-L01.md)
+- [Leibniz-Institut für Deutsche Sprache – Wortbildungsarten](https://grammis.ids-mannheim.de/systematische-grammatik/496) · Wortbildungsverfahren · Zuletzt abgerufen: 2026-12-03 · [M2-L3 – Morphologie – Wortstruktur und Flexion](30-M02-L03.md)
+- [Lyrik des deutschen Mittelalters – Einführung zur Edition](https://www.ldm-digital.de/einfuehrungedition.php) · Handschriftenbezogene Edition, Synopsen und Zuschreibung · Zuletzt abgerufen: 2026-12-03 · [M4-L5 – Überlieferung – Textzeugen und Edition](30-M04-L05.md)
+- [Netzwerk der Literaturhäuser – #ZWEITERFRUEHLING](https://www.literaturhaus.net/projekt/zweiterfruehling-buecher-waehren-laenger/) · Historisches Praxisbeispiel der Literaturvermittlung (Kampagnenbeschreibung) · Zuletzt abgerufen: 2026-12-03 · [M9-L3 – Literaturbetrieb – Produktion, Vermittlung und Rezeption](30-M09-L03.md)
+- [Stanford Encyclopedia of Philosophy – Desiderius Erasmus](https://plato.stanford.edu/entries/erasmus/) · Humanistische Bildung und christliche Gelehrsamkeit · Zuletzt abgerufen: 2026-12-03 · [Einführung – Germanistik](10-Introduction.md), [M6-L1 – Humanismus – Philologie und Buchkultur](30-M06-L01.md)
+- [Stanford Encyclopedia of Philosophy – Friedrich Schlegel](https://plato.stanford.edu/entries/schlegel/) · Universalpoesie, Fragment und Ironie · Zuletzt abgerufen: 2026-12-03 · [Einführung – Germanistik](10-Introduction.md), [M7-L1 – Romantik – Sehnsucht, Fragment und Ironie](30-M07-L01.md)
+- [Stanford Encyclopedia of Philosophy – Hermeneutics](https://plato.stanford.edu/entries/hermeneutics/) · Zirkel, Schleiermacher und historische Bedingtheit · Zuletzt abgerufen: 2026-12-03 · [M5-L4 – Hermeneutik – Verstehen und begründete Interpretation](30-M05-L04.md)
+- [Stanford Encyclopedia of Philosophy – Kant’s Account of Reason](https://plato.stanford.edu/entries/kant-reason/) · Öffentlicher Vernunftgebrauch · Zuletzt abgerufen: 2026-12-03 · [M6-L3 – Aufklärung – Vernunft und literarische Öffentlichkeit](30-M06-L03.md)
+- [TEI Consortium – Critical Apparatus](https://guidelines.tei-c.de/en/html/TC.html) · Abschnitt 13.1: Textzeugen, Lesarten und Variantenapparat · Zuletzt abgerufen: 2026-12-03 · [Einführung – Germanistik](10-Introduction.md), [M1-L3 – Textkritik und Überlieferung](30-M01-L03.md)
+- [TEI Consortium – Critical Apparatus](https://tei-c.org/release/doc/tei-p5-doc/en/html/TC.html) · Variantenapparat, Lesarten und Zeugenreferenzen · Zuletzt abgerufen: 2026-12-03 · [Einführung – Germanistik](10-Introduction.md), [M9-L1 – Edition – Lesetext, Varianten und editorische Verantwortung](30-M09-L01.md), [M9-L4 – Digitale Philologie – Transkription, Kodierung und Reproduzierbarkeit](30-M09-L04.md)
+- [The Open University – Approaching plays](https://www.open.edu/openlearn/mod/oucontent/view.php?id=1703&printable=1) · Dialog und Aufführung · Zuletzt abgerufen: 2026-12-03 · [M5-L3 – Dramenanalyse – Dialog, Konflikt und Aufführung](30-M05-L03.md)
+- [The Open University – Approaching poetry](https://www.open.edu/openlearn/mod/oucontent/view.php?id=1713&printable=1) · Rhythmus, Versfuß, Zeilensprung · Zuletzt abgerufen: 2026-12-03 · [M5-L2 – Lyrikanalyse – Metrum, Klang und Bildlichkeit](30-M05-L02.md)
+- [UNC Writing Center – Argument](https://writingcenter.unc.edu/tips-and-tools/argument/) · These, Belege und Gegenargumente · Zuletzt abgerufen: 2026-12-03 · [M10-L3 – Argumentation – Textbefund, Deutung und Gegenlesart](30-M10-L03.md), [M10-L4 – Wissenschaftlicher Aufsatz – Darstellung und Selbstprüfung](30-M10-L04.md)
+- [UNC Writing Center – Evidence](https://writingcenter.unc.edu/tips-and-tools/evidence/) · Primär-/Sekundärquellen und Begründung der Belegfunktion · Zuletzt abgerufen: 2026-12-03 · [M10-L2 – Textkorpus – Auswahl, Dokumentation und Kodierung](30-M10-L02.md), [M10-L3 – Argumentation – Textbefund, Deutung und Gegenlesart](30-M10-L03.md), [M10-L4 – Wissenschaftlicher Aufsatz – Darstellung und Selbstprüfung](30-M10-L04.md)
+- [UNC Writing Center – Literature](https://writingcenter.unc.edu/tips-and-tools/literature-fiction/) · Textanalyse und Auswahl aussagekräftiger Belege · Zuletzt abgerufen: 2026-12-03 · [M10-L1 – Fragestellung – vom Thema zur überprüfbaren Forschungsfrage](30-M10-L01.md), [M10-L2 – Textkorpus – Auswahl, Dokumentation und Kodierung](30-M10-L02.md), [M10-L4 – Wissenschaftlicher Aufsatz – Darstellung und Selbstprüfung](30-M10-L04.md)
+- [UNC Writing Center – Thesis Statements](https://writingcenter.unc.edu/tips-and-tools/thesis-statements/) · Fragestellung und revidierbare These · Zuletzt abgerufen: 2026-12-03 · [M10-L1 – Fragestellung – vom Thema zur überprüfbaren Forschungsfrage](30-M10-L01.md), [M10-L4 – Wissenschaftlicher Aufsatz – Darstellung und Selbstprüfung](30-M10-L04.md)
+- [Universität Basel – Minnesangs Blüte (Seminarbeschreibung)](https://vorlesungsverzeichnis.unibas.ch/de/vorlesungsverzeichnis?id=145322) · Interpretation, Zuschreibung und Aufführungskontext · Zuletzt abgerufen: 2026-12-03 · [M4-L4 – Minnesang – Rollen, Form und Aufführung](30-M04-L04.md)
+- [Universität des Saarlandes – Studium / Intermedialität](https://www.uni-saarland.de/lehrstuhl/solte-gresser/studium.html) · Intermedialer Vergleich und methodische Grenzen · Zuletzt abgerufen: 2026-12-03 · [M9-L2 – Intermedialität – Medienwechsel und Bedeutungsbildung](30-M09-L02.md)
+- [Universität Heidelberg – Germanistik (Studieninhalte)](https://www.gs.uni-heidelberg.de/de/studium/studiengaenge/studiengaenge/studiengaenge/germanistik) · Studieninhalte: drei Teilbereiche · Zuletzt abgerufen: 2026-12-03 · [Einführung – Germanistik](10-Introduction.md), [M1-L1 – Fachgebiete der Germanistik](30-M01-L01.md)
+- [Universität Trier – Mittelhochdeutsches Wörterbuch](https://www.uni-trier.de/forschung/mittelhochdeutsches-woerterbuch/start) · Wörterbuchzeitraum, Textsorten und lexikografische Belege · Zuletzt abgerufen: 2026-12-03 · [M4-L1 – Mittelhochdeutsch – Lesen und Übersetzen](30-M04-L01.md)
+- [Universität Tübingen – Fokalisierung](https://uni-tuebingen.de/fakultaeten/philosophische-fakultaet/fachbereiche/altertums-und-kunstwissenschaften/philologisches-seminar/forschung/lehrstuhl-latein-kirstein/tuebingen-working-group-narrative-dynamics-in-latin-literature/konzepte/fokalisierung/) · Stimme und Informationsbegrenzung · Zuletzt abgerufen: 2026-12-03 · [Einführung – Germanistik](10-Introduction.md), [M5-L1 – Erzähltheorie – Stimme, Fokalisierung und Zeit](30-M05-L01.md)
+- [Universitätsbibliothek Heidelberg – Codex Manesse](https://digi.ub.uni-heidelberg.de/bpd/glanzlichter/codex_manesse.html) · Entstehung, Hände, Lyrik und fehlende Melodienotation · Zuletzt abgerufen: 2026-12-03 · [Einführung – Germanistik](10-Introduction.md), [M4-L2 – Handschriften – Material, Schrift und Beschreibung](30-M04-L02.md), [M4-L4 – Minnesang – Rollen, Form und Aufführung](30-M04-L04.md)
